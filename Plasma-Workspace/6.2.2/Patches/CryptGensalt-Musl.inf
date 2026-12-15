@@ -1,0 +1,14 @@
+ID
+    CryptGensalt-Musl
+TITLE
+    Crypt Gensalt Musl
+DESCRIPTION
+    Changes kcms/users/src/user.cpp.
+UPSTREAMSTATUS
+    Unknown
+CHECKSUM
+    24fd9a8d7a4e31a972dc335d72c275c17db5e08513e499b83efd766091d6fd972196d2c8b700c888853c2115163485354a96a24d11d7674fbe4546ed016ea875
+ORDER
+    10
+STRIPLEVEL
+    1
