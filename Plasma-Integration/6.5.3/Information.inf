@@ -30,11 +30,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Xdg-Desktop-Portal-Kde
     description: Enable support for xdg-desktop-portal-kde (required for flatpak)
-    active: false
     dependencies:
         @KdeSoftwares-Main:Xdg-Desktop-Portal-Kde>=6.0.0 ~ <7.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

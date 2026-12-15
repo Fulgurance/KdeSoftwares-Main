@@ -32,25 +32,22 @@ OPTIONS
 
     name: Libtirpc
     description: Enable libtirpc support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Libtirpc>=1.3.3
     kernelDependencies:
 
     name: Samba
     description: Enable samba support
-    active: false
     dependencies:
         @NetworkingSoftwares-Main:Samba>=4.18.6
     kernelDependencies:
 
     name: Taglib
     description: Enable taglib support
-    active: false
     dependencies:
         @MultimediaLibraries-Main:Taglib>=1.13.1
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

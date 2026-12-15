@@ -130,10 +130,9 @@ OPTIONS
 
     name: Emojier
     description: Enable emojier support
-    active: false
     dependencies:
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
