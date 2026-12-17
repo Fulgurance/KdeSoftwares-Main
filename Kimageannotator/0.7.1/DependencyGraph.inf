@@ -1,0 +1,26 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    c0cc789302a4f9fb772050b87bdc021a880383cfa8bba0df04e90d9d24162080c6543f7ad14feeb834ce2692aefb403941a70866bec4617764b228fcee59f1f5
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Kimageannotator
+    version: 0.7.1
+    checksum: c0cc789302a4f9fb772050b87bdc021a880383cfa8bba0df04e90d9d24162080c6543f7ad14feeb834ce2692aefb403941a70866bec4617764b228fcee59f1f5
+    branches:
+        option: ""
+        offset: 0
+        length: 117
+    id: 1
+    port: KdeSoftwares-Main
+    name: Kcolorpicker
+    version: 0.3.1
+    checksum: 029eba1b5f6fc2020d6fcf568bf41c4764e4afd4c2cc93daba5f03b9c310e55e4785d6254fde5d5cf8763e86a91cb9c80f32b03c37713eaf308d3e8dfff1ed8e
+    branches:
+BRANCHES
+    software: @KdeSoftwares-Main:Kcolorpicker
+    requirement: >=0.2.0
+    versions: 0.3.1
+    candidates:
+        1

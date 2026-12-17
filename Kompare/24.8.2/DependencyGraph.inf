@@ -1,0 +1,33 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    fb2ed647a6adf46bb5e3f096aff5e18b8b8e7115f0e85feaef4d7a209d03d9e74a2d6aa4ed5faa6746e6b9e93b237532d1756d590216175da88276d05ff7acdf
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Kompare
+    version: 24.8.2
+    checksum: fb2ed647a6adf46bb5e3f096aff5e18b8b8e7115f0e85feaef4d7a209d03d9e74a2d6aa4ed5faa6746e6b9e93b237532d1756d590216175da88276d05ff7acdf
+    branches:
+        option: ""
+        offset: 0
+        length: 141
+    id: 1
+    port: KdeSoftwares-Main
+    name: Libkomparediff2
+    version: 25.11.80
+    checksum: c33aeb5456472de3c20d369fe91221c8d3d7e343ee6fe95e5d10e0960971077a0b544cae4a852072ac773e1fcc81c26fee1300c885100c2cd2638424e1eec6c4
+    branches:
+    id: 2
+    port: KdeSoftwares-Main
+    name: Libkomparediff2
+    version: 24.8.2
+    checksum: 265853625467614d816258dac2b8062c599716af0d46210f31ee1cb47be5551fde50d83aa4154d9a8db7c7cdf51f3c36034d5b0d9a9689cdb46bbc6ce1c6bc3d
+    branches:
+BRANCHES
+    software: @KdeSoftwares-Main:Libkomparediff2
+    requirement: >=23.8.0
+    versions: 24.8.2,25.11.80
+    candidates:
+        1
+        2

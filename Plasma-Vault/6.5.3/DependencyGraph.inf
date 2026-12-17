@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    fe1f34d838f07cd75fe52a89c138a9e255fcc659c94cdfa1cd07c310d067895d81e4e611218b7422439d5fc841d9b77dfd3a194e6fa4159ac6673c1d4c12e0b7
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Plasma-Vault
+    version: 6.5.3
+    checksum: fe1f34d838f07cd75fe52a89c138a9e255fcc659c94cdfa1cd07c310d067895d81e4e611218b7422439d5fc841d9b77dfd3a194e6fa4159ac6673c1d4c12e0b7
+    branches:
+BRANCHES

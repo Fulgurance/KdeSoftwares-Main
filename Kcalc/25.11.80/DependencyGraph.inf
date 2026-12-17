@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    e27b1d0b4fe1e3decd6ff7185bf278f218d0f3fd4f0cc14223c84e6aaaff2d164eb990dd8c2ca435b207153d3024aea7bb7c1f992df5eb24ce3d3f7e3deb063b
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Kcalc
+    version: 25.11.80
+    checksum: e27b1d0b4fe1e3decd6ff7185bf278f218d0f3fd4f0cc14223c84e6aaaff2d164eb990dd8c2ca435b207153d3024aea7bb7c1f992df5eb24ce3d3f7e3deb063b
+    branches:
+BRANCHES

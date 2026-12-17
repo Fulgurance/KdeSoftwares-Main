@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    76d8269182602d7b100d8cfc89446a3d5d9aafb3d4c1464ee93001560dab10a37fb7c6fa930c298d987a58854b8f36a3ba3abedd993f01d474db5e88ed30f2e4
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Plasma-Firewall
+    version: 6.2.2
+    checksum: 76d8269182602d7b100d8cfc89446a3d5d9aafb3d4c1464ee93001560dab10a37fb7c6fa930c298d987a58854b8f36a3ba3abedd993f01d474db5e88ed30f2e4
+    branches:
+BRANCHES

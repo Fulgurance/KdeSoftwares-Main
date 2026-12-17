@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    44e9e486d1c400dcfe8ae7b5d3fe5e36a0dfc3c268655034e4d62a6ecf21d896b366e52ccb1e2879dc1f9dbd0aad4746bfc7d50b4e6610d67454a5c97fdc0c5c
+INDEX
+    id: 0
+    port: KdeSoftwares-Main
+    name: Plasma-Systemmonitor
+    version: 6.5.3
+    checksum: 44e9e486d1c400dcfe8ae7b5d3fe5e36a0dfc3c268655034e4d62a6ecf21d896b366e52ccb1e2879dc1f9dbd0aad4746bfc7d50b4e6610d67454a5c97fdc0c5c
+    branches:
+BRANCHES
