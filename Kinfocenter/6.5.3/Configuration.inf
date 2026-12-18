@@ -1,0 +1,9 @@
+FILES
+    path: /etc/xdg/kcm-about-distrorc
+    description: Distribution information
+    format: ini
+    entries:
+        keyword: Name
+        section: General
+        description: Distribution name shown in the information centre
+        type: string
