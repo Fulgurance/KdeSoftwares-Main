@@ -2,6 +2,12 @@ FILES
     path: /etc/xdg/kcm-about-distrorc
     description: Distribution information
     format: ini
+    separator: =
+    comments:
+        #
+        ;
+    includes:
+        keyword: include
     entries:
         keyword: Name
         section: General
