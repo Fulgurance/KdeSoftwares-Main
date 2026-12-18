@@ -90,3 +90,43 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/lib64/kconf_update_bin/gtk_theme
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib64/kconf_update_bin/remove_deprecated_gtk4_option_v2
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib64/libexec/gtk3_preview
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/share/kconf_update/remove_window_decorations_from_gtk_css.sh
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
