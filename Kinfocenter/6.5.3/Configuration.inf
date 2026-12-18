@@ -7,3 +7,28 @@ FILES
         section: General
         description: Distribution name shown in the information centre
         type: string
+
+        keyword: LogoPath
+        section: General
+        description: Distribution icon name or image path
+        type: string
+
+        keyword: Website
+        section: General
+        description: Distribution website
+        type: string
+
+        keyword: Version
+        section: General
+        description: Distribution version displayed to users
+        type: string
+
+        keyword: Variant
+        section: General
+        description: Distribution edition
+        type: string
+
+        keyword: UseOSReleaseVersion
+        section: General
+        description: Use VERSION instead of VERSION_ID from os-release
+        type: boolean
