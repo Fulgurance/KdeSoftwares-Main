@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kirigami-addons
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
         @QtLibraries-Main:Qtdeclarative>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kirigami>=6.0.0 ~ <7.0.0

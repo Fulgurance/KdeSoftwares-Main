@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kdeplasma-addons
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeSoftwares-Main:Plasma5support>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kholidays>=6.0.0 ~ <7.0.0

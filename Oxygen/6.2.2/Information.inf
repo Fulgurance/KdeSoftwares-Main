@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/oxygen
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Frameworkintegration>=6.0.0 ~ <7.0.0
 KERNELDEPENDENCIES

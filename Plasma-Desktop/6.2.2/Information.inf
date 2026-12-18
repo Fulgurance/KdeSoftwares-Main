@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/plasma-desktop
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @Utilities-Main:Pciutils>=3.10.0
         @Utilities-Main:Accountsservice>=23.13.9
         @Utilities-Main:Udisks>=2.10.0

@@ -26,15 +26,15 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/org.kde.kate.desktop",
+        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.kate.desktop",
                         text:       "Categories=Qt;KDE;Utility;TextEditor;Development;",
                         newText:    "Categories=Qt;KDE;Utility;TextEditor;")
 
         if option("MultipleInstances")
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/org.kde.kate.desktop",
+            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.kate.desktop",
                             text:       "Exec=kate -b %U",
                             newText:    "Exec=kate -n")
         end

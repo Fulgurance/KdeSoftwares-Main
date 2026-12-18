@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/plasma-workspace
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
         @QtLibraries-Main:Qtpositioning>=6.0.0 ~ <7.0.0

@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/dolphin
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @NetworkingSoftwares-Main:Openssh>=9.9.0-p1
 KERNELDEPENDENCIES
 OPTIONS

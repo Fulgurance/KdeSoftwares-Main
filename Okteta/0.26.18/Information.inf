@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/okteta
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @BaseLibraries-Main:Qca>=2.3.9(Qt5)
         @QtLibraries-Main:Qtscript>=5.0.0 ~ <6.0.0
         @KdeBase-Main:Kcodecs>=5.0.0 ~ <6.0.0

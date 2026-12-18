@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/spectacle
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
         @GraphicsLibraries-Main:Opencv>=4.10.0

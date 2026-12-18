@@ -25,16 +25,16 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/xdg")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/xdg")
 
         kcmAboutDistrorcData = <<-CODE
         [General]
-        Name=#{Ism.settings.systemName}
+        Name=#{systemName}
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/xdg/kcm-about-distrorc",kcmAboutDistrorcData)
+        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/xdg/kcm-about-distrorc",kcmAboutDistrorcData)
     end
 
 end

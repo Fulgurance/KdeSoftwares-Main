@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kmenuedit
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0

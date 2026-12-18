@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/ark
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @BaseLibraries-Main:Libarchive>=3.7.1
 KERNELDEPENDENCIES
 OPTIONS

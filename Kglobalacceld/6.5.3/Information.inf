@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kglobalacceld
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0

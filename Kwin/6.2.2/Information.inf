@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kwin
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @InputDriverLibraries-Main:Libinput>=1.23.0
         @KdeSoftwares-Main:Kdecoration>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kscreenlocker>=6.0.0 ~ <7.0.0

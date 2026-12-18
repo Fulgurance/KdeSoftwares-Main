@@ -27,11 +27,11 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
         if option("Linux-Pam")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/pam.d")
+            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d")
 
             kdeData = <<-CODE
             auth requisite pam_nologin.so
@@ -42,7 +42,7 @@ class Target < ISM::Software
             password include system-password
             session include system-session
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/pam.d/kde",kdeData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kde",kdeData)
 
             kdeNpData = <<-CODE
             auth requisite pam_nologin.so
@@ -53,18 +53,18 @@ class Target < ISM::Software
             password include system-password
             session include system-session
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/pam.d/kde-np",kdeNpData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kde-np",kdeNpData)
 
             kscreensaverData = <<-CODE
             auth include system-auth
             account include system-account
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}etc/pam.d/kscreensaver",kscreensaverData)
+            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kscreensaver",kscreensaverData)
         end
 
         if !option("Emojier")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/bin/plasma-emojier")
-            deleteFile("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/org.kde.plasma.emojier.desktop")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/bin/plasma-emojier")
+            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.plasma.emojier.desktop")
         end
     end
 

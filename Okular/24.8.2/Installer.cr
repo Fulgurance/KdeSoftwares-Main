@@ -26,10 +26,10 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath} install",
+        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
                     path:       buildDirectoryPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/org.kde.okular.desktop",
+        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.okular.desktop",
                         text:       "Categories=Qt;KDE;Graphics;Office;Viewer;",
                         newText:    "Categories=Qt;KDE;Graphics;Viewer;")
     end

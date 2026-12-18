@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kio-extras
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @NetworkingLibraries-Main:Kdsoap>=2.1.1
         @BaseLibraries-Main:Qcoro>=0.11.0
         @KdeSoftwares-Main:Plasma-Activities>=6.0.0 ~ <7.0.0

@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://invent.kde.org/plasma/knighttime
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcoreaddons>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kdbusaddons>=6.0.0 ~ <7.0.0

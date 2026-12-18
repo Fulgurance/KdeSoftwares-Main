@@ -11,6 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/ksnip/kColorPicker
 DEPENDENCIES
+        @ProgrammingTools-Main:Cmake>=3.27.2
 KERNELDEPENDENCIES
 OPTIONS
 UNIQUEDEPENDENCIES
