@@ -11,17 +11,17 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kio-extras
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @NetworkingLibraries-Main:Kdsoap>=2.1.1
-        @BaseLibraries-Main:Qcoro>=0.11.0
-        @KdeSoftwares-Main:Plasma-Activities>=6.0.0 ~ <7.0.0
-        @KdeSoftwares-Main:Plasma-Activities-Stats>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kdnssd>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Syntax-Highlighting>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Ktextwidgets>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @NetworkingLibraries-Main:Kdsoap>=2.1.1
+    @BaseLibraries-Main:Qcoro>=0.11.0
+    @KdeSoftwares-Main:Plasma-Activities>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Plasma-Activities-Stats>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kdnssd>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Syntax-Highlighting>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Ktextwidgets>=6.0.0 ~ <7.0.0
 OPTIONS
     name: Libssh
     description: Enable libssh support

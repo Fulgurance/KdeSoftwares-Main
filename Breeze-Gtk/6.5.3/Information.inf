@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/breeze-gtk
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @GraphicsLibraries-Main:Gtk>=3.24.38
-        @BaseLibraries-Main:Pycairo>=1.24.0
-        @KdeSoftwares-Main:Breeze>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @GraphicsLibraries-Main:Gtk>=3.24.38
+    @BaseLibraries-Main:Pycairo>=1.24.0
+    @KdeSoftwares-Main:Breeze>=6.0.0 ~ <7.0.0

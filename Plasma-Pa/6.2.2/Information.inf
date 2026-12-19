@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/plasma-pa
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @MultimediaLibraries-Main:Libcanberra>=0.30.0(Gstreamer,Pulseaudio)
-        @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
-        @KdeSoftwares-Main:Pulseaudio-Qt>=1.6.1
-        @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
-        @KdeBase-Main:Kitemmodels>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @MultimediaLibraries-Main:Libcanberra>=0.30.0(Gstreamer,Pulseaudio)
+    @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Pulseaudio-Qt>=1.6.1
+    @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
+    @KdeBase-Main:Kitemmodels>=6.0.0 ~ <7.0.0

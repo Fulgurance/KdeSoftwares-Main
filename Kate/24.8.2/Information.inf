@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kate
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
+    @ProgrammingTools-Main:Cmake>=3.27.2
 OPTIONS
     name: MultipleInstances
     description: Allow kate to edit files with mutiple instances

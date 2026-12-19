@@ -11,19 +11,19 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/plasma-workspace
 DEPENDENCIES
-        @ProgrammingTools-Main:Cmake>=3.27.2
-        @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
-        @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtpositioning>=6.0.0 ~ <7.0.0
-        @QtLibraries-Main:Qtlocation>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kparts>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Knotifyconfig>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Ktexteditor>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Kded>=6.0.0 ~ <7.0.0
-        @KdeBase-Main:Baloo>=6.0.0 ~ <7.0.0
-        @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
-        @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtpositioning>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtlocation>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kparts>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Knotifyconfig>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Ktexteditor>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kded>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Baloo>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
+    @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
 OPTIONS
     name: Kpipewire
     description: Enable kpipewire support
