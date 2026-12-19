@@ -21,8 +21,3 @@ DEPENDENCIES
         @KdeBase-Main:Kcolorscheme>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kquickcharts>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kiconthemes>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

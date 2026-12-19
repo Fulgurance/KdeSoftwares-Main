@@ -15,8 +15,3 @@ DEPENDENCIES
         @NetworkingSoftwares-Main:Bluez>=5.68.0
         @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Bluez-Qt>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

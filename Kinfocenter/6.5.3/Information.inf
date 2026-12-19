@@ -25,8 +25,3 @@ DEPENDENCIES
         @KdeBase-Main:Kauth>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

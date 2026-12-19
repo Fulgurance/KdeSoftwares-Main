@@ -18,8 +18,3 @@ DEPENDENCIES
         @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcrash>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

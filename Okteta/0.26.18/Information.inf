@@ -30,8 +30,3 @@ DEPENDENCIES
         @KdeBase-Main:Kcrash>=5.0.0 ~ <6.0.0
         @KdeBase-Main:Kdbusaddons>=5.0.0 ~ <6.0.0
         @KdeBase-Main:Kdoctools>=5.0.0 ~ <6.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

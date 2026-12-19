@@ -15,8 +15,3 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Gtk>=3.24.38
         @BaseLibraries-Main:Pycairo>=1.24.0
         @KdeSoftwares-Main:Breeze>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

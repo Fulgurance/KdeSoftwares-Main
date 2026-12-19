@@ -17,8 +17,3 @@ DEPENDENCIES
         @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0
         @SecurityLibraries-Main:Libgcrypt>=1.10.2
         @KdeBase-Main:Kwallet>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

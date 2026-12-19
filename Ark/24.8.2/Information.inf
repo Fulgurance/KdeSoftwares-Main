@@ -13,38 +13,28 @@ WEBSITE
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @BaseLibraries-Main:Libarchive>=3.7.1
-KERNELDEPENDENCIES
 OPTIONS
     name: Cpio
     description: Enable cpio support
     dependencies:
         @Archivers-Main:Cpio>=2.14.0
-    kernelDependencies:
 
     name: P7zip
     description: Enable p7zip support
     dependencies:
         @Archivers-Main:P7zip>=17.4.0
-    kernelDependencies:
 
     name: Unrar
     description: Enable unrar support
     dependencies:
         @Archivers-Main:Unrar>=6.2.10
-    kernelDependencies:
 
     name: Unzip
     description: Enable unzip support
     dependencies:
         @Archivers-Main:Unzip>=6.0.0
-    kernelDependencies:
 
     name: Zip
     description: Enable zip support
     dependencies:
         @Archivers-Main:Zip>=3.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

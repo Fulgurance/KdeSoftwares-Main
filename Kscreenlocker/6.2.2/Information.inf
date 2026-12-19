@@ -15,8 +15,3 @@ DEPENDENCIES
         @KdeSoftwares-Main:Layer-Shell-Qt>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kidletime>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

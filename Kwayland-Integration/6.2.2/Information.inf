@@ -15,8 +15,3 @@ DEPENDENCIES
         @QtLibraries-Main:Qtwayland>=5.0.0 ~ <6.0.0
         @KdeBase-Main:Kwindowsystem>=5.0.0 ~ <6.0.0
         @KdeBase-Main:Kwayland>=5.0.0 ~ <6.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

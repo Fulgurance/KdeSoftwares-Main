@@ -15,8 +15,3 @@ DEPENDENCIES
         @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
         @GraphicsLibraries-Main:Opencv>=4.10.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

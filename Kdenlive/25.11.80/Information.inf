@@ -15,8 +15,3 @@ DEPENDENCIES
         @MultimediaSoftwares-Main:V4l-Utils>=1.24.1
         @MultimediaLibraries-Main:Mlt>=7.30.0
         @QtLibraries-Main:Qtnetworkauth>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

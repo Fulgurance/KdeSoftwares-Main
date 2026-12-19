@@ -24,15 +24,9 @@ DEPENDENCIES
         @KdeBase-Main:Baloo>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
         @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Kpipewire
     description: Enable kpipewire support
     active: true
     dependencies:
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

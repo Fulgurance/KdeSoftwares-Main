@@ -21,8 +21,3 @@ DEPENDENCIES
         @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kwindowsystem>=6.0.0 ~ <7.0.0
         @XorgBase-Main:Xsettingsd>=1.0.2
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

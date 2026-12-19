@@ -21,8 +21,3 @@ DEPENDENCIES
         @KdeBase-Main:Knewstuff>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kservice>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

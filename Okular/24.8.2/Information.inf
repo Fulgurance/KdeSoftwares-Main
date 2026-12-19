@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @KdeBase-Main:Threadweaver>=6.0.0 ~ <7.0.0
         @GraphicsLibraries-Main:Poppler>=23.8.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

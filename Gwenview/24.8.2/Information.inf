@@ -14,8 +14,3 @@ DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
         @MultimediaLibraries-Main:Exiv2>=0.28.0
         @KdeSoftwares-Main:Kimageannotator>=0.6.1
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

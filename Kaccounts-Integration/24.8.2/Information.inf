@@ -21,8 +21,3 @@ DEPENDENCIES
         @BaseLibraries-Main:Qcoro>=0.11.0
         @BaseLibraries-Main:Libaccounts-Qt>=1.17.0
         @BaseLibraries-Main:Signond>=8.61.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

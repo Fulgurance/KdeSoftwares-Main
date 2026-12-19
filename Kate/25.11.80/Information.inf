@@ -12,14 +12,7 @@ WEBSITE
     https://github.com/KDE/kate
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
 OPTIONS
     name: MultipleInstances
     description: Allow kate to edit files with mutiple instances
     active: true
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

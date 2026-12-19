@@ -62,49 +62,42 @@ DEPENDENCIES
         @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
         @KdeBase-Main:Qqc2-Desktop-Style>=6.0.0 ~ <7.0.0
         @KdeSoftwares-Main:Kaccounts-Integration>=24.8.2
-KERNELDEPENDENCIES
 OPTIONS
     name: Kwayland-Integration
     description: Enable wayland support for qt5 applications
     active: true
     dependencies:
         @KdeSoftwares-Main:Kwayland-Integration>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: Xf86-Input-Libinput
     description: Enable xf86-input-libinput support for mouse and touchpad kcm
     active: true
     dependencies:
         @InputDrivers-Main:Xf86-Input-Libinput>=1.5.0
-    kernelDependencies:
 
     name: Linux-Pam
     description: Enable linux-pam support
     active: true
     dependencies:
         @SecuritySoftwares-Main:Linux-Pam>=1.5.3
-    kernelDependencies:
 
     name: Bluedevil
     description: Enable bluedevil support
     active: true
     dependencies:
         @KdeSoftwares-Main:Bluedevil>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: NetworkManager
     description: Enable networkmanager support
     active: true
     dependencies:
         @KdeSoftwares-Main:Plasma-Nm>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: ModemManager
     description: Enable modemmanager support
     active: true
     dependencies:
         @KdeBase-Main:ModemManager-Qt>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: Pulseaudio
     description: Enable pulseaudio support
@@ -112,14 +105,12 @@ OPTIONS
     dependencies:
         @MultimediaSoftwares-Main:Pulseaudio>=16.1.0
         @KdeSoftwares-Main:Plasma-Pa>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: Phonon-Backend-Vlc
     description: Enable vlc backend support
     active: true
     dependencies:
         @MultimediaLibraries-Main:Phonon-Backend-Vlc>=0.11.3
-    kernelDependencies:
 
     name: Sddm
     description: Enable sddm support
@@ -127,13 +118,6 @@ OPTIONS
     dependencies:
         @DisplayManagers-Main:Sddm>=0.20.0
         @KdeSoftwares-Main:Sddm-Kcm>=6.0.0 ~ <7.0.0
-    kernelDependencies:
 
     name: Emojier
     description: Enable emojier support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

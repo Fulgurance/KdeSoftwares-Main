@@ -7,13 +7,8 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt based Color Picker with popup menu 
+    Qt based Color Picker with popup menu
 WEBSITE
     https://github.com/ksnip/kColorPicker
 DEPENDENCIES
         @ProgrammingTools-Main:Cmake>=3.27.2
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

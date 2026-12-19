@@ -27,14 +27,8 @@ DEPENDENCIES
         @KdeBase-Main:Kguiaddons>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Kxmlgui>=5.0.0 ~ <7.0.0
         @KdeBase-Main:Kstatusnotifieritem>=6.0.0 ~ <7.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Xdg-Desktop-Portal-Kde
     description: Enable support for xdg-desktop-portal-kde (required for flatpak)
     dependencies:
         @KdeSoftwares-Main:Xdg-Desktop-Portal-Kde>=6.0.0 ~ <7.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

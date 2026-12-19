@@ -24,8 +24,3 @@ DEPENDENCIES
         @KdeBase-Main:Kpackage>=6.0.0 ~ <7.0.0
         @KdeBase-Main:Knewstuff>=6.0.0 ~ <7.0.0
         @BaseLibraries-Main:Libcap>=2.69.0
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
