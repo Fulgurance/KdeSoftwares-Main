@@ -28,7 +28,6 @@ OPTIONS
         @BaseLibraries-Main:Pycairo>=1.24.0(Python-3.13)
 OPTIONGROUPS
     name: Python
-    default: Python-3.13
     minimum: 1
     maximum: 1
     options:
