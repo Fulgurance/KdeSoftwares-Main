@@ -9,6 +9,12 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kwin
 DEPENDENCIES
+    @XorgBase-Main:Xcb-Util-Image>=0.4.1
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Xcb-Util-Cursor>=0.1.4
+    @XorgBase-Main:Xcb-Util-Wm>=0.4.2
+    @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
     @ProgrammingTools-Main:Cmake>=3.27.2
     @InputDriverLibraries-Main:Libinput>=1.23.0
     @KdeSoftwares-Main:Kdecoration>=6.0.0 ~ <7.0.0

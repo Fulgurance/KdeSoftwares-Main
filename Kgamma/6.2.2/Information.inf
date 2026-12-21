@@ -9,6 +9,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kgamma
 DEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXxf86vm>=1.1.5
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
     @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0

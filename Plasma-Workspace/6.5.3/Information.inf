@@ -9,6 +9,19 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/plasma-workspace
 DEPENDENCIES
+    @XorgBase-Main:LibIce>=1.1.1
+    @GraphicsLibraries-Main:LibSm>=1.2.4
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXau>=1.0.11
+    @XorgBase-Main:LibXcursor>=1.2.1
+    @XorgBase-Main:LibXfixes>=6.0.1
+    @XorgBase-Main:LibXft>=2.3.8
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibXtst>=1.2.4
+    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Xcb-Util-Image>=0.4.1
+    @XorgBase-Main:Xcb-Util>=0.4.1
+    @XorgBase-Main:Xcb-Util-Cursor>=0.1.4
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
