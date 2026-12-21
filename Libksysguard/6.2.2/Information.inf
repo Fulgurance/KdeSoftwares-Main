@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Libksysguard
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Library to retrieve information on the current status of computer hardware
+    Exposes process statistics and resource usage to graphical system monitoring tools.
 WEBSITE
     https://github.com/KDE/libksysguard
 DEPENDENCIES

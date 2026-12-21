@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma5support
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Support components for porting from KF5/Qt5 to KF6/Qt6
+    Supports applications and plugins that still depend on interfaces from Plasma 5.
 WEBSITE
     https://github.com/KDE/plasma5support
 DEPENDENCIES

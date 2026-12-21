@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Kirigami-Addons
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Add-ons for the Kirigami framework
+    Adds reusable controls for building adaptive applications with the Kirigami framework.
 WEBSITE
     https://github.com/KDE/kirigami-addons
 DEPENDENCIES

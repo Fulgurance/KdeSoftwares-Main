@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Desktop
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    The Plasma KDE workspace
+    Supplies the desktop shell, panels and widgets for a Plasma workstation session.
 WEBSITE
     https://github.com/KDE/plasma-desktop
 DEPENDENCIES
@@ -121,3 +119,5 @@ OPTIONS
 
     name: Emojier
     description: Enable emojier support
+COMPONENTS
+    name: DesktopEnvironment

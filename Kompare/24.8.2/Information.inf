@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Kompare
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    GUI front-end program that enables differences between source files to be viewed and merged
+    Compares text files side by side and applies individual differences between versions.
 WEBSITE
     https://github.com/KDE/kompare
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Nano
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    A minimal Plasma shell package
+    Adapts the Plasma workspace to devices with limited screen space and resources.
 WEBSITE
     https://github.com/KDE/plasma-nano
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Konversation
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    User-friendly and fully-featured IRC client
+    Connects to IRC networks and organises conversations into channels and private chats.
 WEBSITE
     https://github.com/KDE/konversation
 DEPENDENCIES

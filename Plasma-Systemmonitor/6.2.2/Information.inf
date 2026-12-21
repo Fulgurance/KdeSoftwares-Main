@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Systemmonitor
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    An interface for monitoring system sensors, process information and other system resources
+    Displays running processes and resource usage in configurable monitoring dashboards.
 WEBSITE
     https://github.com/KDE/plasma-systemmonitor
 DEPENDENCIES

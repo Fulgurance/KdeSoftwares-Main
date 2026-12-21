@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Workspace-Wallpapers
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Wallpapers for Plasma Workspaces
+    Installs background images for use in Plasma workspaces and desktop themes.
 WEBSITE
     https://github.com/KDE/plasma-workspace-wallpapers
 DEPENDENCIES

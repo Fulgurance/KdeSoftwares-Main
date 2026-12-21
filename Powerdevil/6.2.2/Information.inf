@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Powerdevil
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Manages the power consumption settings of a Plasma shell
+    Manages power profiles, screen brightness and sleep behaviour for Plasma sessions.
 WEBSITE
     https://github.com/KDE/powerdevil
 DEPENDENCIES

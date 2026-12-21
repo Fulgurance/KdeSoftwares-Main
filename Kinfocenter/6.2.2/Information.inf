@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Kinfocenter
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    View information about your computer's hardware
+    Displays hardware details, operating system information and graphics capabilities.
 WEBSITE
     https://github.com/KDE/kinfocenter
 DEPENDENCIES

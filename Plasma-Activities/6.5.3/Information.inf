@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Activities
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Plasma library and runtime components
+    Lets applications organise windows and resources into separate desktop activities.
 WEBSITE
     https://github.com/KDE/plasma-activities
 DEPENDENCIES

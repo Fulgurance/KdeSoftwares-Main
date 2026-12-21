@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Layer-Shell-Qt
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Qt component to allow applications to make use of the Wayland wl-layer-shell protocol
+    Positions Qt windows on Wayland desktop layers for panels, overlays and notifications.
 WEBSITE
     https://github.com/KDE/layer-shell-qt
 DEPENDENCIES

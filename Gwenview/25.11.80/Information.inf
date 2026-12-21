@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Gwenview
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Image viewer by KDE
+    Browses image collections and performs basic edits such as rotation and cropping.
 WEBSITE
     https://github.com/KDE/gwenview
 DEPENDENCIES

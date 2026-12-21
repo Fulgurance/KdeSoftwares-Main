@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Kwallet-Pam
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    PAM Integration with KWallet adn unlock KWallet when you login
+    Unlocks the user's desktop wallet during login through the PAM authentication stack.
 WEBSITE
     https://github.com/KDE/kwallet-pam
 DEPENDENCIES

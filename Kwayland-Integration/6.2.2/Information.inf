@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Kwayland-Integration
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Integration plugins for various KDE frameworks for the Wayland windowing system
+    Integrates Wayland applications with services and settings in the Plasma desktop.
 WEBSITE
     https://github.com/KDE/kwayland-integration
 DEPENDENCIES

@@ -1,5 +1,3 @@
-PORT
-    KdeSoftwares-Main
 NAME
     Plasma-Nm
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Plasma applet written in QML for managing network connections
+    Manages wired Ethernet, wireless and VPN connections from the Plasma desktop panel.
 WEBSITE
     https://github.com/KDE/plasma-nm
 DEPENDENCIES
