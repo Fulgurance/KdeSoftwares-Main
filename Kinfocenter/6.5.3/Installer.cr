@@ -13,28 +13,28 @@ class Target < ISM::Software
                                     -DBUILD_TESTING=OFF             \
                                     -Wno-dev                        \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/xdg")
+        createDirectory(path: "#{stagedPath}etc/xdg")
 
         kcmAboutDistrorcData = <<-CODE
         [General]
         Name=#{systemName}
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/xdg/kcm-about-distrorc",kcmAboutDistrorcData)
+        writeFile(path: "#{stagedPath}etc/xdg/kcm-about-distrorc",data: kcmAboutDistrorcData)
     end
 
 end

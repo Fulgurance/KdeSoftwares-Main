@@ -14,22 +14,22 @@ class Target < ISM::Software
                                     -DFORCE_NOT_REQUIRED_DEPENDENCIES=\"LibSpectre;CHM;LibZip;DjVuLibre;EPub;QMobipocket;Discount;Poppler;TIFF;KExiv2Qt6\"  \
                                     -Wno-dev                                                                                                                \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.okular.desktop",
+        replaceFileText(path:       "#{stagedPath}usr/share/applications/org.kde.okular.desktop",
                         text:       "Categories=Qt;KDE;Graphics;Office;Viewer;",
                         newText:    "Categories=Qt;KDE;Graphics;Viewer;")
     end

@@ -14,27 +14,27 @@ class Target < ISM::Software
                                     -DBUILD_kwrite=OFF              \
                                     -Wno-dev                        \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.kate.desktop",
+        replaceFileText(path:       "#{stagedPath}usr/share/applications/org.kde.kate.desktop",
                         text:       "Categories=Qt;KDE;Utility;TextEditor;Development;",
                         newText:    "Categories=Qt;KDE;Utility;TextEditor;")
 
-        if option("MultipleInstances")
-            fileReplaceText(path:       "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.kate.desktop",
+        if option(name: "MultipleInstances")
+            replaceFileText(path:       "#{stagedPath}usr/share/applications/org.kde.kate.desktop",
                             text:       "Exec=kate -b %U",
                             newText:    "Exec=kate -n")
         end

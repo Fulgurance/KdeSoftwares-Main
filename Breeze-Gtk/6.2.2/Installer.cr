@@ -10,24 +10,24 @@ class Target < ISM::Software
 
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr                       \
                                     -DCMAKE_BUILD_TYPE=Release                         \
-                                    -DPython3_EXECUTABLE=#{use(variable: "PYTHON")}    \
+                                    -DPython3_EXECUTABLE=#{get(variable: "PYTHON")}    \
                                     -DBUILD_TESTING=OFF                                \
                                     -Wno-dev                                           \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
 
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
 
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
     end
 
 end

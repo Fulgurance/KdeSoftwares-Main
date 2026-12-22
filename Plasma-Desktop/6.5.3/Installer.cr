@@ -11,28 +11,28 @@ class Target < ISM::Software
         runCmakeCommand(arguments:  "-DCMAKE_INSTALL_PREFIX=/usr    \
                                     -DCMAKE_BUILD_TYPE=Release      \
                                     -DBUILD_TESTING=OFF             \
-                                    -DBUILD_KCM_MOUSE_X11=#{option("Xf86-Input-Libinput") ? "ON" : "OFF"}       \
-                                    -DBUILD_KCM_TOUCHPAD_X11=#{option("Xf86-Input-Libinput") ? "ON" : "OFF"}    \
+                                    -DBUILD_KCM_MOUSE_X11=#{option(name: "Xf86-Input-Libinput") ? "ON" : "OFF"}       \
+                                    -DBUILD_KCM_TOUCHPAD_X11=#{option(name: "Xf86-Input-Libinput") ? "ON" : "OFF"}    \
                                     -DBUILD_KCM_TABLET=OFF          \
                                     -Wno-dev                        \
                                     ..",
-                        path:       buildDirectoryPath)
+                        path:       buildPath)
     end
     
     def build
         super
 
-        makeSource(path: buildDirectoryPath)
+        runMakeCommand(path: buildPath)
     end
     
     def prepareInstallation
         super
 
-        makeSource( arguments:  "DESTDIR=#{builtSoftwareDirectoryPath}#{rootPath} install",
-                    path:       buildDirectoryPath)
+        runMakeCommand( arguments:  "DESTDIR=#{stagedPath} install",
+                    path:       buildPath)
 
-        if option("Linux-Pam")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d")
+        if option(name: "Linux-Pam")
+            createDirectory(path: "#{stagedPath}etc/pam.d")
 
             kdeData = <<-CODE
             auth requisite pam_nologin.so
@@ -43,7 +43,7 @@ class Target < ISM::Software
             password include system-password
             session include system-session
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kde",kdeData)
+            writeFile(path: "#{stagedPath}etc/pam.d/kde",data: kdeData)
 
             kdeNpData = <<-CODE
             auth requisite pam_nologin.so
@@ -54,18 +54,18 @@ class Target < ISM::Software
             password include system-password
             session include system-session
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kde-np",kdeNpData)
+            writeFile(path: "#{stagedPath}etc/pam.d/kde-np",data: kdeNpData)
 
             kscreensaverData = <<-CODE
             auth include system-auth
             account include system-account
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/pam.d/kscreensaver",kscreensaverData)
+            writeFile(path: "#{stagedPath}etc/pam.d/kscreensaver",data: kscreensaverData)
         end
 
-        if !option("Emojier")
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/bin/plasma-emojier")
-            deleteFile("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/org.kde.plasma.emojier.desktop")
+        if !option(name: "Emojier")
+            deleteFile(path: "#{stagedPath}usr/bin/plasma-emojier")
+            deleteFile(path: "#{stagedPath}usr/share/applications/org.kde.plasma.emojier.desktop")
         end
     end
 
