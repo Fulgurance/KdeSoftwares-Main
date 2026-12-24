@@ -18,7 +18,7 @@ DEPENDENCIES
     @XorgBase-Main:LibXft>=2.3.8
     @XorgBase-Main:LibXrender>=0.9.11
     @XorgBase-Main:LibXtst>=1.2.4
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Xcb-Util-Image>=0.4.1
     @XorgBase-Main:Xcb-Util>=0.4.1
     @XorgBase-Main:Xcb-Util-Cursor>=0.1.4

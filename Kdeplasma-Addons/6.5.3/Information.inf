@@ -18,4 +18,4 @@ DEPENDENCIES
     @KdeBase-Main:Purpose>6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
     @KdeBase-Main:Kitemmodels>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtquick3d>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtquick3d[6]>=6.0.0

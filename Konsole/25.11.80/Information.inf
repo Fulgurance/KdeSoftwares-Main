@@ -11,7 +11,7 @@ WEBSITE
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.0.0 ~ <7.0.0
-    @QtLibraries-Main:Qtmultimedia>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtmultimedia[6]>=6.0.0
     @QtLibraries-Main:Qt5compat>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kbookmarks>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
@@ -29,7 +29,7 @@ DEPENDENCIES
     @KdeBase-Main:Kservice>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Ktextwidgets>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kwidgetsaddons>=6.0.0 ~ <7.0.0
-    @KdeBase-Main:Kwindowsystem>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kwindowsystem[6]>=6.0.0
     @KdeBase-Main:Kxmlgui>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kpty>=6.0.0 ~ <7.0.0
     @BaseLibraries-Main:Icu>=73.2.0

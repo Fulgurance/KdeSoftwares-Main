@@ -11,7 +11,7 @@ WEBSITE
 DEPENDENCIES
     @XorgBase-Main:Xcb-Util-Image>=0.4.1
     @XorgBase-Main:LibX11>=1.8.6
-    @XorgBase-Main:Libxcb>=1.16.0
+    @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Xcb-Util-Cursor>=0.1.4
     @XorgBase-Main:Xcb-Util-Wm>=0.4.2
     @XorgBase-Main:Xcb-Util-Keysyms>=0.4.1
@@ -19,9 +19,9 @@ DEPENDENCIES
     @InputDriverLibraries-Main:Libinput>=1.23.0
     @KdeSoftwares-Main:Kdecoration>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kscreenlocker>=6.0.0 ~ <7.0.0
-    @Utilities-Main:Lcms2>=2.14.0
+    @Utilities-Main:Lcms2>=2.14
     @KdeSoftwares-Main:Kglobalacceld>=6.0.0 ~ <7.0.0
     @GraphicsLibraries-Main:Libdisplay-Info>=0.2.0
-    @KdeBase-Main:Kwayland>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kwayland[6]>=6.0.0
 COMPONENTS
     name: WindowManager

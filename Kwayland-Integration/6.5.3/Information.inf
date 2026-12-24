@@ -10,6 +10,6 @@ WEBSITE
     https://github.com/KDE/kwayland-integration
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @QtLibraries-Main:Qtwayland>=5.0.0 ~ <6.0.0
-    @KdeBase-Main:Kwindowsystem>=5.0.0 ~ <6.0.0
-    @KdeBase-Main:Kwayland>=5.0.0 ~ <6.0.0
+    @QtLibraries-Main:Qtwayland[5]>=5.0.0
+    @KdeBase-Main:Kwindowsystem[5]>=5.0.0
+    @KdeBase-Main:Kwayland[5]>=5.0.0

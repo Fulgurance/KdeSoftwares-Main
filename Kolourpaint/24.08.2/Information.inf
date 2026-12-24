@@ -1,0 +1,12 @@
+NAME
+    Kolourpaint
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Draws and edits bitmap images with simple painting, selection and annotation tools.
+WEBSITE
+    https://github.com/KDE/kolourpaint
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2

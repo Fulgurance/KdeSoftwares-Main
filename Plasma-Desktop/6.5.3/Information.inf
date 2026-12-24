@@ -53,13 +53,13 @@ DEPENDENCIES
     @KdeSoftwares-Main:Qqc2-Breeze-Style>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Ksystemstats>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kio-Extras>=23.8.0
-    @MultimediaLibraries-Main:Sound-Theme-Freedesktop>=0.8.0
+    @MultimediaLibraries-Main:Sound-Theme-Freedesktop>=0.8
     @KdeSoftwares-Main:Ocean-Sound-Theme>=6.0.0 ~ <7.0.0
     @Utilities-Main:Xdg-Utils>=1.1.3
     @Utilities-Main:Xdg-User-Dirs>=0.8.0
     @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
     @KdeBase-Main:Qqc2-Desktop-Style>=6.0.0 ~ <7.0.0
-    @KdeSoftwares-Main:Kaccounts-Integration>=24.8.2
+    @KdeSoftwares-Main:Kaccounts-Integration>=24.08.2
 OPTIONS
     name: Kwayland-Integration
     description: Enable wayland support for qt5 applications
@@ -101,7 +101,7 @@ OPTIONS
     description: Enable pulseaudio support
     active: true
     dependencies:
-        @MultimediaSoftwares-Main:Pulseaudio>=16.1.0
+        @MultimediaSoftwares-Main:Pulseaudio>=16.1
         @KdeSoftwares-Main:Plasma-Pa>=6.0.0 ~ <7.0.0
 
     name: Phonon-Backend-Vlc

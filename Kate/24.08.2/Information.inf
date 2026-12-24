@@ -1,0 +1,16 @@
+NAME
+    Kate
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Edits multiple source files with project navigation, syntax highlighting and plugins.
+WEBSITE
+    https://github.com/KDE/kate
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2
+OPTIONS
+    name: MultipleInstances
+    description: Allow kate to edit files with mutiple instances
+    active: true

@@ -16,13 +16,13 @@ OPTIONS
     name: Python-3.12
     description: Enable python-3.12 support
     dependencies:
-        @ProgrammingLanguages-Main:Python>=3.12.0 ~ <3.13.0
+        @ProgrammingLanguages-Main:Python[3.12]>=3.12.0
         @PythonLibraries-Main:Pycairo>=1.24.0(Python-3.12)
 
     name: Python-3.13
     description: Enable python-3.13 support
     dependencies:
-        @ProgrammingLanguages-Main:Python>=3.13.0 ~ <3.14.0
+        @ProgrammingLanguages-Main:Python[3.13]>=3.13.0
         @PythonLibraries-Main:Pycairo>=1.24.0(Python-3.13)
 OPTIONGROUPS
     name: Python

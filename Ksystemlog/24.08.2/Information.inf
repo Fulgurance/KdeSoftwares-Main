@@ -1,0 +1,12 @@
+NAME
+    Ksystemlog
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Displays and filters system log messages in a graphical troubleshooting interface.
+WEBSITE
+    https://github.com/KDE/ksystemlog
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2

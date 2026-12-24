@@ -1,0 +1,13 @@
+NAME
+    Kompare
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Compares text files side by side and applies individual differences between versions.
+WEBSITE
+    https://github.com/KDE/kompare
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @KdeSoftwares-Main:Libkomparediff2>=23.8.0

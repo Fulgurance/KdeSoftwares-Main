@@ -10,5 +10,5 @@ WEBSITE
     https://github.com/KDE/xdg-desktop-portal-kde
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @QtLibraries-Main:Qtbase>=6.0.0 ~ <7.0.0(Cups)
+    @QtLibraries-Main:Qtbase[6]>=6.0.0(Cups)
     @Utilities-Main:Xdg-Desktop-Portal>=1.18.4

@@ -1,0 +1,38 @@
+NAME
+    Ark
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Browses, creates and extracts compressed archives from a graphical file manager.
+WEBSITE
+    https://github.com/KDE/ark
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @BaseLibraries-Main:Libarchive>=3.7.1
+OPTIONS
+    name: Cpio
+    description: Enable cpio support
+    dependencies:
+        @Archivers-Main:Cpio>=2.14.0
+
+    name: P7zip
+    description: Enable p7zip support
+    dependencies:
+        @Archivers-Main:P7zip>=17.4.0
+
+    name: Unrar
+    description: Enable unrar support
+    dependencies:
+        @Archivers-Main:Unrar>=6.2.10
+
+    name: Unzip
+    description: Enable unzip support
+    dependencies:
+        @Archivers-Main:Unzip>=6.0.0
+
+    name: Zip
+    description: Enable zip support
+    dependencies:
+        @Archivers-Main:Zip>=3.0.0

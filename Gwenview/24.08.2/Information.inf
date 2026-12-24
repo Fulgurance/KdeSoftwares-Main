@@ -1,0 +1,14 @@
+NAME
+    Gwenview
+VERSION
+    24.08.2
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Browses image collections and performs basic edits such as rotation and cropping.
+WEBSITE
+    https://github.com/KDE/gwenview
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.27.2
+    @MultimediaLibraries-Main:Exiv2>=0.28.0
+    @KdeSoftwares-Main:Kimageannotator>=0.6.1
