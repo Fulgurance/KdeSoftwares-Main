@@ -1,0 +1,34 @@
+NAME
+    Okteta
+VERSION
+    0.26.60
+ARCHITECTURES
+    x86_64
+DESCRIPTION
+    Views and edits binary files in hexadecimal and character formats. Experimental KF6 pre-alpha.
+WEBSITE
+    https://invent.kde.org/utilities/okteta
+DEPENDENCIES
+    @ProgrammingTools-Main:Cmake>=3.30.5
+    @ProgrammingTools-Main:Extra-Cmake-Modules>=6.33.0 ~ <7.0.0
+    @Archivers-Main:Bzip2>=1.0.8
+    @Archivers-Main:Xz>=5.6.3
+    @Archivers-Main:Zstd>=1.5.6
+    @BaseLibraries-Main:Zlib>=1.3.1
+    @BaseLibraries-Main:Shared-Mime-Info>=2.2
+    @QtLibraries-Main:Qtbase[6]>=6.10.0
+    @QtLibraries-Main:Qt5compat[6]>=6.10.0
+    @QtLibraries-Main:Qtdeclarative[6]>=6.10.0
+    @KdeBase-Main:Kbookmarks>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcolorscheme>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcompletion>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kcrash>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kdbusaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kio>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kitemviews>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kparts>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kservice>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kwidgetsaddons>=6.33.0 ~ <7.0.0
+    @KdeBase-Main:Kxmlgui>=6.33.0 ~ <7.0.0
