@@ -20,7 +20,7 @@ OPTIONS
     name: P7zip
     description: Enable p7zip support
     dependencies:
-        @Archivers-Main:P7zip>=17.4.0
+        @Archivers-Main:P7zip>=17.04
 
     name: Unrar
     description: Enable unrar support

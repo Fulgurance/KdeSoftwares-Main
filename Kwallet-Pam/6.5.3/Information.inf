@@ -10,7 +10,7 @@ WEBSITE
     https://github.com/KDE/kwallet-pam
 DEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-    @Utilities-Main:Socat>=1.8.0-r1
+    @Utilities-Main:Socat>=1.8.0.1
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
     @QtLibraries-Main:Qtbase[6]>=6.0.0
     @SecurityLibraries-Main:Libgcrypt>=1.10.2
