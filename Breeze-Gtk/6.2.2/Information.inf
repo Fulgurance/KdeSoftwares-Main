@@ -10,15 +10,23 @@ WEBSITE
     https://github.com/KDE/breeze-gtk
 DEPENDENCIES
     @GraphicsLibraries-Main:Gtk>=3.24.38
+
     @KdeSoftwares-Main:Breeze>=6.0.0 ~ <7.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+
     @GraphicsLibraries-Main:Gtk>=3.24.38
+
     @KdeSoftwares-Main:Breeze>=6.0.0 ~ <7.0.0
+
     @Shells-Main:Bash
+
     @ProgrammingTools-Main:Binutils
+
     @Utilities-Main:Coreutils
+
     @ProgrammingTools-Main:Gcc
+
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Python-3.12
