@@ -9,30 +9,47 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/ark
 DEPENDENCIES
+    @BaseLibraries-Main:Libarchive>=3.7.1
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @BaseLibraries-Main:Libarchive>=3.7.1
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Cpio
     description: Enable cpio support
     dependencies:
+        @Archivers-Main:Cpio>=2.14.0
+    buildDependencies:
         @Archivers-Main:Cpio>=2.14.0
 
     name: P7zip
     description: Enable p7zip support
     dependencies:
         @Archivers-Main:P7zip>=17.04
+    buildDependencies:
+        @Archivers-Main:P7zip>=17.04
 
     name: Unrar
     description: Enable unrar support
     dependencies:
+        @Archivers-Main:Unrar>=6.2.10
+    buildDependencies:
         @Archivers-Main:Unrar>=6.2.10
 
     name: Unzip
     description: Enable unzip support
     dependencies:
         @Archivers-Main:Unzip>=6.0.0
+    buildDependencies:
+        @Archivers-Main:Unzip>=6.0.0
 
     name: Zip
     description: Enable zip support
     dependencies:
+        @Archivers-Main:Zip>=3.0.0
+    buildDependencies:
         @Archivers-Main:Zip>=3.0.0

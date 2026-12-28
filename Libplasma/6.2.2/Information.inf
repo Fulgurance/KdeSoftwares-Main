@@ -9,7 +9,16 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/libplasma
 DEPENDENCIES
+    @KdeSoftwares-Main:Plasma-Activities>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Ksvg>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeSoftwares-Main:Plasma-Activities>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Ksvg>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

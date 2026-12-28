@@ -8,6 +8,11 @@ DESCRIPTION
     Installs background images for use in Plasma workspaces and desktop themes.
 WEBSITE
     https://github.com/KDE/plasma-workspace-wallpapers
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

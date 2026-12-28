@@ -8,5 +8,10 @@ DESCRIPTION
     Creates and opens encrypted storage folders through the Plasma desktop interface.
 WEBSITE
     https://github.com/KDE/plasma-vault
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

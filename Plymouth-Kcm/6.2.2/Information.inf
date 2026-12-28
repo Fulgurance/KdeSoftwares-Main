@@ -8,5 +8,10 @@ DESCRIPTION
     Lets users preview and choose the Plymouth boot screen through Plasma system settings.
 WEBSITE
     https://github.com/KDE/plymouth-kcm
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

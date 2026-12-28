@@ -8,5 +8,10 @@ DESCRIPTION
     Monitors disk health indicators and warns desktop users about potential drive failure.
 WEBSITE
     https://github.com/KDE/plasma-disks
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

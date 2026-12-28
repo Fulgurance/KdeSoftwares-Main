@@ -12,6 +12,17 @@ DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Xcb-Util>=0.4.1
+    @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtsensors[6]>=6.0.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Xcb-Util>=0.4.1
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
     @QtLibraries-Main:Qtsensors[6]>=6.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

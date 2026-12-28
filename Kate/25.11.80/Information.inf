@@ -8,8 +8,13 @@ DESCRIPTION
     Edits multiple source files with project navigation, syntax highlighting and plugins.
 WEBSITE
     https://github.com/KDE/kate
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: MultipleInstances
     description: Allow kate to edit files with mutiple instances

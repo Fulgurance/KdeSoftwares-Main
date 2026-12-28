@@ -8,5 +8,10 @@ DESCRIPTION
     Performs scientific, statistical and numerical calculations in a desktop calculator.
 WEBSITE
     https://github.com/KDE/kcalc
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

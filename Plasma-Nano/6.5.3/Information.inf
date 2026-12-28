@@ -8,5 +8,10 @@ DESCRIPTION
     Adapts the Plasma workspace to devices with limited screen space and resources.
 WEBSITE
     https://github.com/KDE/plasma-nano
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

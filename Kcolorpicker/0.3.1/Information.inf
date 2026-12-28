@@ -8,5 +8,10 @@ DESCRIPTION
     Adds a reusable colour selection control to graphical applications built with Qt.
 WEBSITE
     https://github.com/ksnip/kColorPicker
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

@@ -9,5 +9,12 @@ DESCRIPTION
 WEBSITE
     https://github.com/KDE/kompare
 DEPENDENCIES
+    @KdeSoftwares-Main:Libkomparediff2>=23.8.0
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeSoftwares-Main:Libkomparediff2>=23.8.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

@@ -8,5 +8,10 @@ DESCRIPTION
     Connects to IRC networks and organises conversations into channels and private chats.
 WEBSITE
     https://github.com/KDE/konversation
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

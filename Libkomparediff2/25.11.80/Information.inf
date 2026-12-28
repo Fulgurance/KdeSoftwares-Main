@@ -8,5 +8,10 @@ DESCRIPTION
     Parses differences between text files for graphical comparison and patch applications.
 WEBSITE
     https://github.com/KDE/libkomparediff2
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

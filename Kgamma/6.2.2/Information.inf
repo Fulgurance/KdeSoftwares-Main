@@ -11,6 +11,15 @@ WEBSITE
 DEPENDENCIES
     @XorgBase-Main:LibX11>=1.8.6
     @XorgBase-Main:LibXxf86vm>=1.1.5
+    @QtLibraries-Main:Qtbase[6]>=6.0.0
+    @KdeBase-Main:Kconfig>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kconfigwidgets>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kdoctools>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXxf86vm>=1.1.5
     @ProgrammingTools-Main:Cmake>=3.27.2
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
     @QtLibraries-Main:Qtbase[6]>=6.0.0
@@ -19,3 +28,8 @@ DEPENDENCIES
     @KdeBase-Main:Kdoctools>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Ki18n>=6.0.0 ~ <7.0.0
     @KdeBase-Main:Kcmutils>=6.0.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

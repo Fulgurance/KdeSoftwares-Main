@@ -8,5 +8,10 @@ DESCRIPTION
     Configures network firewall rules through a graphical Plasma settings module.
 WEBSITE
     https://github.com/KDE/plasma-firewall
-DEPENDENCIES
+BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make

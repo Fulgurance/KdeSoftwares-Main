@@ -20,6 +20,29 @@ DEPENDENCIES
     @XorgBase-Main:LibXtst>=1.2.4
     @XorgBase-Main:Libxcb>=1.16
     @XorgBase-Main:Xcb-Util-Image>=0.4.1
+    @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
+    @QtLibraries-Main:Qtpositioning>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kparts>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Knotifyconfig>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Ktexteditor>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Kded>=6.0.0 ~ <7.0.0
+    @KdeBase-Main:Baloo>=6.0.0 ~ <7.0.0
+    @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
+    @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+BUILDDEPENDENCIES
+    @XorgBase-Main:LibIce>=1.1.1
+    @GraphicsLibraries-Main:LibSm>=1.2.4
+    @XorgBase-Main:LibX11>=1.8.6
+    @XorgBase-Main:LibXau>=1.0.11
+    @XorgBase-Main:LibXcursor>=1.2.1
+    @XorgBase-Main:LibXfixes>=6.0.1
+    @XorgBase-Main:LibXft>=2.3.8
+    @XorgBase-Main:LibXrender>=0.9.11
+    @XorgBase-Main:LibXtst>=1.2.4
+    @XorgBase-Main:Libxcb>=1.16
+    @XorgBase-Main:Xcb-Util-Image>=0.4.1
     @ProgrammingTools-Main:Cmake>=3.27.2
     @KdeSoftwares-Main:Libksysguard>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kwin>=6.0.0 ~ <7.0.0
@@ -32,9 +55,16 @@ DEPENDENCIES
     @KdeBase-Main:Baloo>=6.0.0 ~ <7.0.0
     @KdeSoftwares-Main:Kirigami-Addons>=1.5.0
     @KdeBase-Main:Kio>=6.0.0 ~ <7.0.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Kpipewire
     description: Enable kpipewire support
     active: true
     dependencies:
+        @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
+    buildDependencies:
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
