@@ -1,11 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-
-        super
-    end
-
     def configure
         super
 
@@ -16,7 +10,7 @@ class Target < ISM::Software
                                      -DBUILD_DESIGNERPLUGIN=OFF             \
                                      -DBUILD_STRUCTURESTOOL=OFF             \
                                      -DFETCHCONTENT_FULLY_DISCONNECTED=ON   \
-                                     ..",
+                                     #{sourcePath}",
                         path:       buildPath)
     end
 

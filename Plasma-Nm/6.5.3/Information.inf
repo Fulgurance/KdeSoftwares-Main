@@ -10,29 +10,17 @@ WEBSITE
     https://github.com/KDE/plasma-nm
 DEPENDENCIES
     @KdeBase-Main:NetworkManager-Qt>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:ModemManager-Qt>=6.0.0 ~ <7.0.0
-
     @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @KdeBase-Main:NetworkManager-Qt>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:ModemManager-Qt>=6.0.0 ~ <7.0.0
-
     @KdeSoftwares-Main:Libplasma>=6.0.0 ~ <7.0.0
-
     @KdeBase-Main:Prison>=6.0.0 ~ <7.0.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

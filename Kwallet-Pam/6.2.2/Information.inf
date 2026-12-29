@@ -10,31 +10,18 @@ WEBSITE
     https://github.com/KDE/kwallet-pam
 DEPENDENCIES
     @Utilities-Main:Socat>=1.8.0.1
-
     @QtLibraries-Main:Qtbase[6]>=6.0.0
-
     @SecurityLibraries-Main:Libgcrypt>=1.10.2
-
     @KdeBase-Main:Kwallet>=6.0.0 ~ <7.0.0
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @Utilities-Main:Socat>=1.8.0.1
-
     @ProgrammingTools-Main:Extra-Cmake-Modules>=6.7.0
-
     @QtLibraries-Main:Qtbase[6]>=6.0.0
-
     @SecurityLibraries-Main:Libgcrypt>=1.10.2
-
     @KdeBase-Main:Kwallet>=6.0.0 ~ <7.0.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make

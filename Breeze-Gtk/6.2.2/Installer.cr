@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                     -DPython3_EXECUTABLE=#{get(variable: "PYTHON")}    \
                                     -DBUILD_TESTING=OFF                                \
                                     -Wno-dev                                           \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
 

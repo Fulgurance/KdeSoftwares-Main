@@ -1,10 +1,5 @@
 class Target < ISM::Software
 
-    def prepare
-        @buildDirectory = true
-        super
-    end
-    
     def configure
         super
 
@@ -13,7 +8,7 @@ class Target < ISM::Software
                                     -DBUILD_TESTING=OFF                                                                                                     \
                                     -DFORCE_NOT_REQUIRED_DEPENDENCIES=\"LibSpectre;CHM;LibZip;DjVuLibre;EPub;QMobipocket;Discount;Poppler;TIFF;KExiv2Qt6\"  \
                                     -Wno-dev                                                                                                                \
-                                    ..",
+                                    #{sourcePath}",
                         path:       buildPath)
     end
     

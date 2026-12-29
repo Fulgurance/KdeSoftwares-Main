@@ -12,15 +12,9 @@ DEPENDENCIES
     @NetworkingSoftwares-Main:Openssh>=9.9p1
 BUILDDEPENDENCIES
     @ProgrammingTools-Main:Cmake>=3.27.2
-
     @NetworkingSoftwares-Main:Openssh>=9.9p1
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
