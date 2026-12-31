@@ -19,3 +19,5 @@ OPTIONS
     name: MultipleInstances
     description: Allow kate to edit files with mutiple instances
     active: true
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

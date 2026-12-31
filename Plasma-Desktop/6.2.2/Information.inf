@@ -197,3 +197,5 @@ OPTIONS
     description: Enable emojier support
 COMPONENTS
     name: DesktopEnvironment
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

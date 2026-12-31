@@ -44,3 +44,5 @@ BUILDDEPENDENCIES
     @ProgrammingTools-Main:Make
 COMPONENTS
     name: WindowManager
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

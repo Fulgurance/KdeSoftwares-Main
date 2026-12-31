@@ -52,3 +52,5 @@ OPTIONS
         @KdeSoftwares-Main:Xdg-Desktop-Portal-Kde>=6.0.0 ~ <7.0.0
     buildDependencies:
         @KdeSoftwares-Main:Xdg-Desktop-Portal-Kde>=6.0.0 ~ <7.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

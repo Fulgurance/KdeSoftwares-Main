@@ -53,3 +53,5 @@ OPTIONS
         @Archivers-Main:Zip>=3.0.0
     buildDependencies:
         @Archivers-Main:Zip>=3.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

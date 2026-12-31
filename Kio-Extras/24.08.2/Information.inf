@@ -65,3 +65,5 @@ OPTIONS
         @MultimediaLibraries-Main:Taglib>=1.13.1
     buildDependencies:
         @MultimediaLibraries-Main:Taglib>=1.13.1
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

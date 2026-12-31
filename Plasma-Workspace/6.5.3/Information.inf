@@ -74,3 +74,5 @@ OPTIONS
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
     buildDependencies:
         @KdeSoftwares-Main:Kpipewire>=6.0.0 ~ <7.0.0
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild

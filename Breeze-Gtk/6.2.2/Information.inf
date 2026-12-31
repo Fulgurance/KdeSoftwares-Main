@@ -45,3 +45,5 @@ OPTIONGROUPS
     options:
         Python-3.12
         Python-3.13
+BUILDREQUIREMENTS
+    allowedLinkers: Bfd, Lld, Mold, Wild
